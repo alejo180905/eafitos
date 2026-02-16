@@ -1,0 +1,13 @@
+# Archivos compilados
+*.o
+*.out
+*.exe
+
+# Ejecutable
+eafitos
+
+# VS Code
+.vscode/
+
+# Carpetas de build
+build/
